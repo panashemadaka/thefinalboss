@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trading Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-900 text-white font-sans">
+
+    <header class="flex items-center justify-between border-b border-slate-800 px-6 py-3">
+        <h1 class="text-lg font-bold tracking-widest text-white">TRADING INTELLIGENCE</h1>
+        <div class="flex items-center gap-6 text-sm">
+            <div class="flex items-center gap-2 text-emerald-400">
+                <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Live Data Feed
+            </div>
+            <div id="clock" class="text-slate-300"></div>
+        </div>
+    </header>
+
+    <main id="app-container" class="flex-1 p-6 grid grid-cols-1 lg:grid-cols-4 gap-6 auto-rows-min"></main>
+
+    <!-- Load JavaScript at the VERY END so HTML renders first -->
+    <script src="app.js"></script>
+</body>
+</html>
